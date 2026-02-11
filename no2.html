@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ask You Out ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="tenor-gif-embed" data-postid="21406712" data-share-method="host" data-aspect-ratio="1.20755" data-width="100%"><a href="https://tenor.com/view/cute-cat-gif-21406712">Cute Cat Sticker</a>from <a href="https://tenor.com/search/cute+cat-stickers">Cute Cat Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <h1>Be my Valentine pretty one🫣</h1>
+        <p>You don't have a choice😎</p>
+
+        <div class="btn">
+            <a href="yes.html"> Yes💕</a>
+            <a href="no2.html" id="move-random">No😢</a>
+        </div>
+        <canvas id="confettiCanvas"></canvas>
+    </div>
+    
+    <script>
+    const music = document.getElementById("bg-music");
+    music.volume = 0.8;
+    music.loop = true;
+
+    const playMusic = () => {
+        music.play().catch(err => console.log("Music cannot autoplay:", err));
+        window.removeEventListener("click", playMusic);
+    };
+
+    window.addEventListener("click", playMusic);
+</script>
+
+    <script src="script.js"></script>
+</body>
+</html>

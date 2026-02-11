@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffe5e5;
+}
+
+/* CENTER EVERYTHING INSIDE */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* 🔥 THIS IS KEY */
+    text-align: center;
+    gap: 20px;
+    max-width: 500px;
+    margin: 20px;
+}
+
+/* CENTER THE IMAGE/GIF */
+.container .tenor-gif-embed {
+    display: flex;
+    justify-content: center;
+    max-width: 200px;
+}
+
+/* CENTER BUTTON GROUP */
+.container .btn {
+    display: flex;
+    justify-content: center; /* 🔥 */
+    gap: 25px;
+}
+
+/* CENTER CONTENT INSIDE BUTTONS */
+.btn a {
+    display: flex; /* 🔥 */
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #111;
+    background: #fff;
+    padding: 10px 25px;
+    border-radius: 8px;
+    box-shadow: 0.5rem 1rem 3rem hsl(0, 0%, 0%, 0.3);
+}
+
+.btn2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px; /* space between button and text */
+    margin-top: 15px;
+}
+
+.btn2 a {
+    display: inline-block;
+    padding: 10px 28px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn2 a:hover {
+    transform: scale(1.05);
+}
+
+.click-text {
+    text-align: center;
+    font-size: 14px;
+}
